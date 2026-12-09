@@ -21,7 +21,7 @@ Once the resources are created, follow the steps in [How To Enable Cloud Funnel 
 ### Create Resources
 
 ```
-terraform init
+terraform init -lockfile=readonly
 terraform apply
 ```
 

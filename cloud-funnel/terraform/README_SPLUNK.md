@@ -28,7 +28,7 @@ Once the resources are created, follow the steps in [Configure AWS services for 
 ### Create Resources
 
 ```
-terraform init
+terraform init -lockfile=readonly
 terraform apply
 ```
 
